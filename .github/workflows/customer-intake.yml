@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   acknowledge:
-    if: contains(github.event.issue.labels.*.name, 'customer-request')
+    if: startsWith(github.event.issue.title, '[Task]')
     runs-on: ubuntu-latest
     steps:
       - name: Acknowledge request and explain review
@@ -18,26 +18,42 @@ jobs:
         with:
           script: |
             const issue = context.payload.issue;
+            const labels = [
+              { name: "customer-request", color: "1d76db", description: "Incoming customer task request" },
+              { name: "received", color: "0e8a16", description: "Request received automatically" },
+              { name: "needs-review", color: "fbca04", description: "Needs human scope and safety review" }
+            ];
+            for (const label of labels) {
+              try {
+                await github.rest.issues.createLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  ...label
+                });
+              } catch (error) {
+                if (error.status !== 422) throw error;
+              }
+            }
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issue.number,
+              labels: ["customer-request", "received", "needs-review"]
+            });
             const body = [
               "Thanks — your task request has been received.",
               "",
               "Status: **Received; not yet accepted or started.**",
               "",
-              "The request will need a capability, scope, deadline, and safety review before any work is promised. No payment, purchase, public posting, account change, or external commitment will be made automatically.",
+              "The request needs a capability, scope, deadline, and safety review before any work is promised. No payment, purchase, public posting, account change, or external commitment will be made automatically.",
               "",
               "Please do not add passwords, identity documents, bank details, or confidential customer information to this public thread.",
               "",
               "This first version records and acknowledges requests. It does not yet use an AI model to perform the requested work or deliver files."
-            ].join("\n");
+            ].join("\\n");
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: issue.number,
               body
-            });
-            await github.rest.issues.addLabels({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: issue.number,
-              labels: ["received", "needs-review"]
             });
