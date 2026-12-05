@@ -1,15 +1,24 @@
-# AI Income Opportunity Research Agent
+# Multi-lane Income and Commerce Research Agent
 
-A zero-upfront-cost cloud researcher that scans public search feeds for Malaysia-accessible remote and freelance opportunities, with special attention to Arabic/English language work and online task roles.
+A zero-upfront-cost cloud researcher for a Malaysia-based solo operator.
 
-## What it does
-- Runs daily at 09:00 Malaysia time through GitHub Actions.
+## Opportunity lanes
+- Remote jobs, paid online tasks, and freelance services
+- Arabic/English translation, writing, food and chef-related services
+- Affiliate programs, referral partnerships, and commission sales
+- Graphic design, social media assets, templates, and digital products
+- Global ecommerce trends, print-on-demand, supplier/fulfilment models, and marketplace opportunities
+
+## Automation
+- Runs daily at 09:00 Malaysia time using GitHub Actions.
 - Can also be started manually from the Actions tab.
-- Screens obvious upfront-fee, deposit, investment, crypto/forex, and MLM wording.
-- Saves the latest findings to [reports/latest.md](reports/latest.md).
+- Saves current findings to [reports/latest.md](reports/latest.md).
+- Filters old search-feed items and obvious upfront-fee, deposit, investment, crypto/forex, and MLM language.
 
-## What it does not do
-It does not apply for jobs, create accounts, send messages, or handle payments. Automated screening cannot guarantee a listing is genuine; verify each employer and its payment terms.
+## Important limitations
+This is a research and lead-discovery agent, not an autonomous business operator yet. Public news/search feeds do not prove a job is open, a product is in demand, a program accepts Malaysian applicants, or a business is profitable. It does not create accounts, join affiliate programs, design/publish listings, message customers, accept orders, buy stock, or handle payments.
+
+Before any real-world action, verify country eligibility, local legal/work requirements, official terms, fees, payout method (PayPal only if explicitly supported), shipping, customs, returns, and margins. No inventory or paid subscriptions should be purchased based only on an automated lead.
 
 ## Cost
-The project uses GitHub Actions and public RSS search feeds. It requires no API key or paid hosting for this initial version. GitHub may apply usage limits or policy changes.
+The initial research version uses GitHub Actions and public RSS feeds without paid hosting or API keys. GitHub usage limits and policies apply.
