@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -27,15 +27,38 @@ jobs:
         run: python agent.py
       - name: Generate marketing drafts and content calendar
         run: python content_factory.py
-      - name: Save latest report
+      - name: Save latest report safely despite concurrent repository updates
+        shell: bash
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/latest.md reports/marketing-starter-pack.md
-          if ! git diff --cached --quiet; then
+          set -euo pipefail
+          mkdir -p /tmp/scan-output
+          cp reports/latest.md reports/marketing-starter-pack.md /tmp/scan-output/
+
+          # Rebase by rebuilding the commit on top of the newest main.
+          # Preserve this run's generated reports while discarding stale checkout state.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/scan-output/latest.md reports/latest.md
+            cp /tmp/scan-output/marketing-starter-pack.md reports/marketing-starter-pack.md
+
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add reports/latest.md reports/marketing-starter-pack.md
+
+            if git diff --cached --quiet; then
+              echo "Reports are already up to date."
+              exit 0
+            fi
+
             git commit -m "Update daily opportunity scan"
-            git pull --rebase origin main
-            git push
-          else
-            echo "No report changes to commit."
-          fi
+            if git push origin HEAD:main; then
+              echo "Reports published successfully."
+              exit 0
+            fi
+
+            echo "Push race on attempt $attempt; retrying on latest main."
+          done
+
+          echo "Could not publish reports after three attempts." >&2
+          exit 1
