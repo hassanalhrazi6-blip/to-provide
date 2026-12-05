@@ -1,0 +1,12 @@
+services:
+  - type: worker
+    name: to-provide-autonomous-worker
+    runtime: python
+    region: singapore
+    plan: starter
+    buildCommand: pip install --upgrade pip
+    startCommand: python autonomous_worker.py
+    autoDeploy: true
+    envVars:
+      - key: SCAN_INTERVAL_SECONDS
+        value: "21600"
