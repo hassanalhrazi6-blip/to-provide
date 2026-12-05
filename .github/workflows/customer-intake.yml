@@ -50,7 +50,7 @@ jobs:
               "Please do not add passwords, identity documents, bank details, or confidential customer information to this public thread.",
               "",
               "This first version records and acknowledges requests. It does not yet use an AI model to perform the requested work or deliver files."
-            ].join("\\n");
+            ].join("\n");
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
