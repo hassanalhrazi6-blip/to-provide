@@ -11,7 +11,11 @@ from pathlib import Path
 
 def field(body, heading):
     match = re.search(r"### " + re.escape(heading) + r"\s*\n+(.*?)(?=\n### |\Z)", body, re.S | re.I)
-    return match.group(1).strip() if match else ""
+    value = match.group(1).strip() if match else ""
+    value = re.sub(r"^[-*]\s*", "", value)
+    if value.lower() in {"(not provided)", "not provided", "_no response_"}:
+        return ""
+    return value
 
 def clean(value):
     value = re.sub(r"\r", "", value or "")
