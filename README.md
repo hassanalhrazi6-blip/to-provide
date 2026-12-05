@@ -13,6 +13,7 @@ A zero-upfront-cost cloud researcher for a Malaysia-based solo operator.
 - Runs daily at 09:00 Malaysia time using GitHub Actions.
 - Can also be started manually from the Actions tab.
 - Saves current findings to [reports/latest.md](reports/latest.md).
+- Generates Arabic/English affiliate and service-marketing drafts plus a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
 - Filters old search-feed items and obvious upfront-fee, deposit, investment, crypto/forex, and MLM language.
 
 ## Important limitations
