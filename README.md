@@ -23,3 +23,10 @@ Before any real-world action, verify country eligibility, local legal/work requi
 
 ## Cost
 The initial research version uses GitHub Actions and public RSS feeds without paid hosting or API keys. GitHub usage limits and policies apply.
+
+
+## Customer task intake (first stage)
+- A public GitHub Issue form is available under **Issues → New issue → Request a digital task**.
+- New requests are automatically acknowledged and labeled for review.
+- Do not submit passwords, identity documents, bank details, or confidential data; issue threads are public.
+- Submission is not acceptance, a promise of paid work, or automatic execution. The current intake stage records and acknowledges requests only. AI task execution and private delivery are not yet implemented.
