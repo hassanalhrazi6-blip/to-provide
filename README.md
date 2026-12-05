@@ -1,40 +1,28 @@
-# Multi-lane Income and Commerce Research Agent
+# Cloud Opportunity Research and Digital Task Agent
 
-A zero-upfront-cost cloud researcher for a Malaysia-based solo operator.
+A zero-upfront-cost prototype using GitHub Actions. It is a scheduled researcher plus a public customer-task intake and AI draft workflow.
 
-## Opportunity lanes
-- Remote jobs, paid online tasks, and freelance services
-- Arabic/English translation, writing, food and chef-related services
-- Affiliate programs, referral partnerships, and commission sales
-- Graphic design, social media assets, templates, and digital products
-- Global ecommerce trends, print-on-demand, supplier/fulfilment models, and marketplace opportunities
-
-## Automation
+## 1. Opportunity research
 - Runs daily at 09:00 Malaysia time using GitHub Actions.
-- Can also be started manually from the Actions tab.
-- Saves current findings to [reports/latest.md](reports/latest.md).
-- Generates Arabic/English affiliate and service-marketing drafts plus a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
-- Filters old search-feed items and obvious upfront-fee, deposit, investment, crypto/forex, and MLM language.
+- Scans public feeds for remote work, paid tasks, Arabic/English services, affiliate programs, design, digital products, ecommerce, suppliers, and food-related work.
+- Saves findings to [reports/latest.md](reports/latest.md).
+- Generates Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
 
-## Important limitations
-This is a research and lead-discovery agent, not an autonomous business operator yet. Public news/search feeds do not prove a job is open, a product is in demand, a program accepts Malaysian applicants, or a business is profitable. It does not create accounts, join affiliate programs, design/publish listings, message customers, accept orders, buy stock, or handle payments.
+Search-feed results are leads only. They do not prove a vacancy is open, a product is in demand, Malaysia is eligible, PayPal is supported, or a business is profitable.
 
-Before any real-world action, verify country eligibility, local legal/work requirements, official terms, fees, payout method (PayPal only if explicitly supported), shipping, customs, returns, and margins. No inventory or paid subscriptions should be purchased based only on an automated lead.
+## 2. Customer task intake and AI draft
+- Open **Issues → New issue → Request a digital task**.
+- The workflow parses the request and generates a structured task brief plus an AI first draft using GitHub Models and the workflow's built-in token.
+- The workflow uploads the packet as an artifact for 14 days and comments with a link to the workflow run.
+- Current model: `mistral-ai/ministral-3b`. GitHub Models availability and rate limits apply; no separate paid API key is configured.
+- Supported request categories include translation, writing, menu/recipe documents, market/product research, social copy, and design briefs.
 
-## Cost
-The initial research version uses GitHub Actions and public RSS feeds without paid hosting or API keys. GitHub usage limits and policies apply.
+## 3. Important boundaries
+- **Requests are not automatically accepted.** The AI output is a draft and must be checked for accuracy, missing inputs, rights, privacy, and scope.
+- Market research drafts do not constitute live web research or verified prices, demand, suppliers, commissions, or country eligibility.
+- Customer issues and comments are public in this repository. Do not submit passwords, identity documents, bank/payment details, confidential business data, or private customer information.
+- The current workflow does not privately deliver files to customers, contact customers outside GitHub, create affiliate accounts, publish listings or posts, accept payments, buy products, sign contracts, or make commitments.
+- Any financial, legal, public-publishing, account, or customer commitment requires human approval.
 
-
-## Customer task intake (first stage)
-- A public GitHub Issue form is available under **Issues → New issue → Request a digital task**.
-- New requests are automatically acknowledged and labeled for review.
-- Do not submit passwords, identity documents, bank details, or confidential data; issue threads are public.
-- Submission is not acceptance, a promise of paid work, or automatic execution. The current intake stage records and acknowledges requests only. AI task execution and private delivery are not yet implemented.
-
-## Customer task processing — first working stage
-- A public task form can be opened from **Issues → New issue → Request a digital task**.
-- The task workflow parses the request, labels it for review, creates a task brief and a category-specific workbench, and uploads them as a downloadable workflow artifact.
-- The packet is a structured intake aid, not an AI-generated final deliverable. Requests are not accepted automatically.
-- Issue descriptions and comments are public. Do not submit secrets, identity documents, payment details, or confidential customer data.
-- The issue workflow now uses GitHub Models for a first AI-generated draft through the workflow token; no separate paid API key is configured. Availability and rate limits depend on GitHub Models access.
-- Task drafts are uploaded as workflow artifacts for 14 days. Private customer delivery is not yet implemented; issue text and comments are public.
+## 4. Cost
+The repository uses GitHub Actions, public RSS feeds, and GitHub Models. GitHub's free usage limits and model rate limits apply; paid usage must not be enabled without checking the current terms and obtaining approval.
