@@ -1,7 +1,15 @@
-# AI Income Agent
+# AI Income Opportunity Research Agent
 
-This repository is the project workspace for the user's cloud-based AI agent.
+A zero-upfront-cost cloud researcher that scans public search feeds for Malaysia-accessible remote and freelance opportunities, with special attention to Arabic/English language work and online task roles.
 
-The agent's initial goal is to research legitimate, zero-upfront-cost income opportunities and prepare practical tasks for user approval where required.
+## What it does
+- Runs daily at 09:00 Malaysia time through GitHub Actions.
+- Can also be started manually from the Actions tab.
+- Screens obvious upfront-fee, deposit, investment, crypto/forex, and MLM wording.
+- Saves the latest findings to [reports/latest.md](reports/latest.md).
 
-Deployment and scheduled automation will be configured after the application files and runtime requirements are added.
+## What it does not do
+It does not apply for jobs, create accounts, send messages, or handle payments. Automated screening cannot guarantee a listing is genuine; verify each employer and its payment terms.
+
+## Cost
+The project uses GitHub Actions and public RSS search feeds. It requires no API key or paid hosting for this initial version. GitHub may apply usage limits or policy changes.
