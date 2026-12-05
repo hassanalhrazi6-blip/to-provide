@@ -1,0 +1,59 @@
+name: Request a digital task
+description: Send a task request for review
+title: "[Task] "
+labels: ["customer-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for digital work requests. Do not post passwords, identity documents, payment details, private customer data, or confidential information here. This repository's issue requests are public.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Task category
+      options:
+        - Arabic-English translation
+        - Writing or product description
+        - Menu or recipe document
+        - Market or product research
+        - Social media copy or content plan
+        - Simple design brief
+        - Other digital task
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What do you need?
+      description: Describe the exact result you want.
+      placeholder: Include language, format, audience, and any requirements.
+    validations:
+      required: true
+  - type: textarea
+    id: source_material
+    attributes:
+      label: Source material
+      description: Paste only material you have the right to share. Do not include sensitive personal data.
+    validations:
+      required: false
+  - type: input
+    id: deadline
+    attributes:
+      label: Desired deadline
+      placeholder: e.g. 2026-12-10 or flexible
+    validations:
+      required: false
+  - type: input
+    id: contact
+    attributes:
+      label: Contact method (optional)
+      description: Do not publish a phone number or email unless you accept that it will be public.
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Confirmation
+      options:
+        - label: I understand this request is public and submission does not mean it has been accepted or paid work is guaranteed.
+          required: true
