@@ -1,28 +1,39 @@
 # Cloud Opportunity Research and Digital Task Agent
 
-A zero-upfront-cost prototype using GitHub Actions. It is a scheduled researcher plus a public customer-task intake and AI draft workflow.
+A scheduled GitHub Actions prototype for discovering leads, preparing content drafts, and structuring digital task requests. It is **not** a continuously running autonomous business or a verified income source.
 
-## 1. Opportunity research
-- Runs daily at 09:00 Malaysia time using GitHub Actions.
-- Scans public feeds for remote work, paid tasks, Arabic/English services, affiliate programs, design, digital products, ecommerce, suppliers, and food-related work.
-- Saves findings to [reports/latest.md](reports/latest.md).
+## 1. Opportunity discovery
+- Runs daily at 09:00 Malaysia time and can be started manually from the Actions tab.
+- Searches public news/search feeds across remote work, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related work.
+- Saves candidate leads to [reports/latest.md](reports/latest.md).
 - Generates Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
 
-Search-feed results are leads only. They do not prove a vacancy is open, a product is in demand, Malaysia is eligible, PayPal is supported, or a business is profitable.
+**Evidence limitation:** feed results are discovery leads, not verified vacancies, live product demand, supplier offers, current prices, or guaranteed commissions. Before acting, verify the official page, current terms, Malaysia eligibility, payout method, fees, shipping, returns, and legal/work-permission requirements. Never pay to apply or buy inventory based only on a lead.
 
-## 2. Customer task intake and AI draft
+## 2. Customer task packet
 - Open **Issues → New issue → Request a digital task**.
-- The workflow parses the request and generates a structured task brief plus an AI first draft using GitHub Models and the workflow's built-in token.
-- The workflow uploads the packet as an artifact for 14 days and comments with a link to the workflow run.
-- Current model: `mistral-ai/ministral-3b`. GitHub Models availability and rate limits apply; no separate paid API key is configured.
-- Supported request categories include translation, writing, menu/recipe documents, market/product research, social copy, and design briefs.
+- The workflow creates a structured task brief and a draft file.
+- If `AI_API_KEY` is configured as a GitHub Actions secret, the worker calls an OpenAI-compatible chat-completions endpoint.
+- Optional repository variables: `AI_BASE_URL` (defaults to `https://api.openai.com/v1`) and `AI_MODEL` (defaults to `gpt-4.1-mini`).
+- Without `AI_API_KEY`, the workflow creates an explicitly labelled offline template. It does not pretend that a language model completed the task.
+- The packet is uploaded as a workflow artifact for 14 days.
 
-## 3. Important boundaries
-- **Requests are not automatically accepted.** The AI output is a draft and must be checked for accuracy, missing inputs, rights, privacy, and scope.
-- Market research drafts do not constitute live web research or verified prices, demand, suppliers, commissions, or country eligibility.
-- Customer issues and comments are public in this repository. Do not submit passwords, identity documents, bank/payment details, confidential business data, or private customer information.
-- The current workflow does not privately deliver files to customers, contact customers outside GitHub, create affiliate accounts, publish listings or posts, accept payments, buy products, sign contracts, or make commitments.
-- Any financial, legal, public-publishing, account, or customer commitment requires human approval.
+### Important: public intake
+This repository's GitHub Issues are public. Do not use this intake for private customer work or submit personal data, identity documents, passwords, payment details, confidential files, or private business information. It is currently suitable only for non-sensitive test requests. A private customer portal and private delivery channel have not been implemented.
 
-## 4. Cost
-The repository uses GitHub Actions, public RSS feeds, and GitHub Models. GitHub's free usage limits and model rate limits apply; paid usage must not be enabled without checking the current terms and obtaining approval.
+## 3. Safety and operating boundaries
+The system does not currently:
+- Verify a job vacancy, product demand, seller, supplier, affiliate commission, or payment method automatically.
+- Create accounts, apply for jobs, join affiliate programs, contact customers, publish listings/posts, accept orders, or take payments.
+- Privately deliver work to customers or make legal/commercial commitments.
+- Run continuously 24/7. GitHub Actions runs on a schedule or on repository events.
+
+Human review and explicit approval are required for public posting, spending, contracts, account creation, customer commitments, and other consequential actions.
+
+## 4. Costs and credentials
+- The scheduled discovery and offline task-packet path use public feeds and GitHub Actions; GitHub usage limits apply.
+- Actual AI drafting requires an API key from a compatible provider and may incur provider charges. Do not add a paid key or enable paid billing unless the account owner explicitly chooses to do so.
+- Never place an API key in source code, an issue, a report, or a public file. Use GitHub Actions Secrets.
+
+## 5. Current maturity
+Prototype / controlled test stage. The daily scan's Python research and content-generation steps have run successfully in prior executions, but a report-save conflict was observed and its retry logic was updated. The latest retry fix still needs a fresh successful run. The customer-task workflow has not yet been validated end-to-end with a test issue.
