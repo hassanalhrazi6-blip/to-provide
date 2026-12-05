@@ -3,7 +3,7 @@
 A scheduled GitHub Actions prototype for discovering leads, preparing content drafts, and structuring digital task requests. It is **not** a continuously running autonomous business or a verified income source.
 
 ## 1. Opportunity discovery
-- Runs daily at 09:00 Malaysia time and can be started manually from the Actions tab.
+- Runs automatically at 09:00 and 21:00 Malaysia time (UTC+8) and can be started manually from the Actions tab.
 - Searches public news/search feeds across remote work, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related work.
 - Saves candidate leads to [reports/latest.md](reports/latest.md).
 - Generates Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
