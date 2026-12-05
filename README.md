@@ -36,4 +36,5 @@ The initial research version uses GitHub Actions and public RSS feeds without pa
 - The task workflow parses the request, labels it for review, creates a task brief and a category-specific workbench, and uploads them as a downloadable workflow artifact.
 - The packet is a structured intake aid, not an AI-generated final deliverable. Requests are not accepted automatically.
 - Issue descriptions and comments are public. Do not submit secrets, identity documents, payment details, or confidential customer data.
-- Actual AI execution and private customer delivery still require a secure model/runtime and delivery channel; no paid API key has been added.
+- The issue workflow now uses GitHub Models for a first AI-generated draft through the workflow token; no separate paid API key is configured. Availability and rate limits depend on GitHub Models access.
+- Task drafts are uploaded as workflow artifacts for 14 days. Private customer delivery is not yet implemented; issue text and comments are public.
