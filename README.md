@@ -30,3 +30,10 @@ The initial research version uses GitHub Actions and public RSS feeds without pa
 - New requests are automatically acknowledged and labeled for review.
 - Do not submit passwords, identity documents, bank details, or confidential data; issue threads are public.
 - Submission is not acceptance, a promise of paid work, or automatic execution. The current intake stage records and acknowledges requests only. AI task execution and private delivery are not yet implemented.
+
+## Customer task processing — first working stage
+- A public task form can be opened from **Issues → New issue → Request a digital task**.
+- The task workflow parses the request, labels it for review, creates a task brief and a category-specific workbench, and uploads them as a downloadable workflow artifact.
+- The packet is a structured intake aid, not an AI-generated final deliverable. Requests are not accepted automatically.
+- Issue descriptions and comments are public. Do not submit secrets, identity documents, payment details, or confidential customer data.
+- Actual AI execution and private customer delivery still require a secure model/runtime and delivery channel; no paid API key has been added.
