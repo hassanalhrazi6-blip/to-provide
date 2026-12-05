@@ -31,7 +31,7 @@ BAD = [
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\\s+", " ", unescape(value)).strip()
+    return re.sub(r"\s+", " ", unescape(value)).strip()
 
 def fetch(query):
     url = "https://news.google.com/rss/search?q=" + quote(query) + "&hl=en-MY&gl=MY&ceid=MY:en"
