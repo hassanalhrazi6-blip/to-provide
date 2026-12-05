@@ -74,19 +74,19 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 - Matching terms: marketplace, product
 - Summary: Where to Sell Digital Products: 14 Best Marketplaces 2026 Fello AI
 
-### 9. Printbelle speeds up seller payments with WorldFirst - WorldFirst
+### 9. 13 best ecommerce platforms in 2026: In-depth comparison - Hostinger
+- Lane: Affiliate and commission sales
+- Published: 2026-12-04 (0 days old)
+- Source: https://news.google.com/rss/articles/CBMickFVX3lxTE1JWk5PVmVheVlhVzJwdm9kZGxrNzkzYUZ2Q1dia0U3RDhib1ZINGFPY1RTSW9Na0FmYzc2ZWZrRFBCV3ZRbzNhR0lUYzYwQ19kWVdKZ1l6WGdvMml1dDBFUEM1VkJyTGlndzdwR0RiY1daZw?oc=5
+- Matching terms: ecommerce
+- Summary: 13 best ecommerce platforms in 2026: In-depth comparison Hostinger
+
+### 10. Printbelle speeds up seller payments with WorldFirst - WorldFirst
 - Lane: Global products and ecommerce
 - Published: 2026-12-02 (2 days old)
 - Source: https://news.google.com/rss/articles/CBMiakFVX3lxTE1kb1V0bGVNc1ZmT2VEMlktOFhEWGZsNlRYRUo3V1U2b2xJRjB0ZHpteWIyMUw0MkRoc3h1X0lDWVlFQzNYdXJxaTF0dHEtWEtOYXE2amY3VDNtbFhEaE4tdFZRQWRmSTBuTmc?oc=5
 - Matching terms: seller
 - Summary: Printbelle speeds up seller payments with WorldFirst WorldFirst
-
-### 10. 13 best ecommerce platforms in 2026: In-depth comparison - Hostinger
-- Lane: Affiliate and commission sales
-- Published: 2026-12-02 (3 days old)
-- Source: https://news.google.com/rss/articles/CBMickFVX3lxTE1JWk5PVmVheVlhVzJwdm9kZGxrNzkzYUZ2Q1dia0U3RDhib1ZINGFPY1RTSW9Na0FmYzc2ZWZrRFBCV3ZRbzNhR0lUYzYwQ19kWVdKZ1l6WGdvMml1dDBFUEM1VkJyTGlndzdwR0RiY1daZw?oc=5
-- Matching terms: ecommerce
-- Summary: 13 best ecommerce platforms in 2026: In-depth comparison Hostinger
 
 ### 11. 11 Best Digital Products to Sell Online in 2026 - Shopify
 - Lane: Design and digital services
@@ -403,12 +403,12 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 - Matching terms: remote
 - Summary: Can You Work Remotely in Malaysia? Nomads Embassy
 
-### 56. Driply Launches a Free Platform Where Digital Creators Sell Their Work and Keep 95 Percent - Issuewire.com
+### 56. Driply Launches a Free Platform Where Digital Creators Sell Their Work and Keep 95 Percent - Issuewire
 - Lane: Design and digital services
 - Published: 2026-10-09 (57 days old)
 - Source: https://news.google.com/rss/articles/CBMizgFBVV95cUxPWkZDTDBOcmh2eDFNdUpQc2o2T2RIdmd5eGJybUx0TF9md2stczNyaUo5MldjVE55R0gxc2ppOERTRkpka3VVOERXaEtxRDB2MEh5di01VWQ1NS16bHlLQ0V1OW5yY01FMERnb2ZaU2swNDF4YWR2RzhoWWdYcmtwbFdoNWZhQWhpZ285QWtZZmtKQ0V2aGQ1cWN0dUpXVHRRUTMycTcwQkpweFR6V2tVVEpsVWxWWjc5Tl96OS1wc01BRThvZjRmUWIzNzd3Zw?oc=5
 - Matching terms: creator
-- Summary: Driply Launches a Free Platform Where Digital Creators Sell Their Work and Keep 95 Percent Issuewire.com
+- Summary: Driply Launches a Free Platform Where Digital Creators Sell Their Work and Keep 95 Percent Issuewire
 
 ### 57. E-commerce growth drives demand for multichannel software in Southeast Asia - VnExpress International
 - Lane: Global products and ecommerce
