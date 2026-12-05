@@ -1,0 +1,56 @@
+name: Prepare customer task packet
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+  contents: read
+  actions: read
+
+jobs:
+  prepare:
+    if: startsWith(github.event.issue.title, '[Task]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare task packet
+        env:
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+        run: python task_worker.py
+      - name: Upload task packet
+        id: packet
+        uses: actions/upload-artifact@v4
+        with:
+          name: task-packet-${{ github.event.issue.number }}
+          path: task-output/
+          retention-days: 14
+      - name: Comment with packet status
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const body = [
+              "A structured task packet has been prepared automatically.",
+              "",
+              "**Status: received and prepared for review — not accepted or completed.**",
+              "",
+              `[Open this workflow run to download the task packet] (${runUrl})`,
+              "",
+              "The packet contains a scope brief and a category-specific execution workbench. It is not an AI-generated final deliverable; a reviewer must verify scope, capability, privacy, rights, and deadline.",
+              "",
+              "Do not post passwords, identity documents, bank details, or confidential data in this public issue."
+            ].join("\n");
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issue.number,
+              body
+            });
