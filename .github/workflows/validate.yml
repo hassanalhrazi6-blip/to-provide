@@ -1,0 +1,23 @@
+name: Validate agent code
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python files
+        run: python -m py_compile agent.py content_factory.py task_worker.py generate_ai_draft.py save_ai_draft.py tests/smoke_test.py
+      - name: Run offline intake and draft smoke tests
+        run: python tests/smoke_test.py
