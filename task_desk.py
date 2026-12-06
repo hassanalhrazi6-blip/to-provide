@@ -8,12 +8,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_DB = ROOT / "data" / "task_desk.sqlite3"
+DEFAULT_DB = Path(os.getenv("TASK_DB_PATH", str(ROOT / "data" / "task_desk.sqlite3")))
 STATUSES = ("inbox", "planned", "in_progress", "blocked", "done", "cancelled")
 
 
