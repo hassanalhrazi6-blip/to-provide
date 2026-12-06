@@ -5,6 +5,12 @@ on:
     # 09:00 and 21:00 Malaysia time (UTC+8)
     - cron: "0 1,13 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "agent.py"
+      - "content_factory.py"
+      - "agent_runtime/**"
+      - ".github/workflows/free-agent-cycle.yml"
 
 permissions:
   contents: read
