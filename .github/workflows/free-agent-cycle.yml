@@ -10,6 +10,7 @@ on:
       - "agent.py"
       - "content_factory.py"
       - "agent_runtime/**"
+      - "task_inbox.py"
       - ".github/workflows/free-agent-cycle.yml"
 
 permissions:
@@ -43,6 +44,9 @@ jobs:
 
       - name: Prepare Arabic and English marketing drafts
         run: python content_factory.py
+
+      - name: Process approved safe task packets
+        run: python task_inbox.py
 
       - name: Upload reports
         if: always()
