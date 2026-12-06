@@ -1,39 +1,38 @@
 # Cloud Opportunity Research and Digital Task Agent
 
-A scheduled GitHub Actions prototype for discovering leads, preparing content drafts, and structuring digital task requests. It is **not** a continuously running autonomous business or a verified income source.
+This repository contains a working research-and-drafting prototype plus a tested safety gate. It is not yet a fully autonomous commercial agent.
 
-## 1. Opportunity discovery
-- Runs automatically at 09:00 and 21:00 Malaysia time (UTC+8) and can be started manually from the Actions tab.
-- Searches public news/search feeds across remote work, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related work.
-- Saves candidate leads to [reports/latest.md](reports/latest.md).
-- Generates Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar in [reports/marketing-starter-pack.md](reports/marketing-starter-pack.md).
+## What runs without new payment
 
-**Evidence limitation:** feed results are discovery leads, not verified vacancies, live product demand, supplier offers, current prices, or guaranteed commissions. Before acting, verify the official page, current terms, Malaysia eligibility, payout method, fees, shipping, returns, and legal/work-permission requirements. Never pay to apply or buy inventory based only on a lead.
+- GitHub Actions performs scheduled opportunity scans at 09:00 and 21:00 Malaysia time (UTC+8), as configured in the existing research workflow.
+- The scan searches public feeds for remote work, paid tasks, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related specialist work.
+- Candidate leads are written to reports/latest.md.
+- Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar are prepared in reports/marketing-starter-pack.md.
+- A structured task-packet workflow is present for non-sensitive test tasks. GitHub Issues are public; never submit personal, identity, financial, password, or confidential information there.
 
-## 2. Customer task packet
-- Open **Issues → New issue → Request a digital task**.
-- The workflow creates a structured task brief and a draft file.
-- If `AI_API_KEY` is configured as a GitHub Actions secret, the worker calls an OpenAI-compatible chat-completions endpoint.
-- Optional repository variables: `AI_BASE_URL` (defaults to `https://api.openai.com/v1`) and `AI_MODEL` (defaults to `gpt-4.1-mini`).
-- Without `AI_API_KEY`, the workflow creates an explicitly labelled offline template. It does not pretend that a language model completed the task.
-- The packet is uploaded as a workflow artifact for 14 days.
+## New safety controls
 
-### Important: public intake
-This repository's GitHub Issues are public. Do not use this intake for private customer work or submit personal data, identity documents, passwords, payment details, confidential files, or private business information. It is currently suitable only for non-sensitive test requests. A private customer portal and private delivery channel have not been implemented.
+The agent_runtime/approval_gate.py module allows read-only research and local drafting, but blocks publishing, customer messages, account creation, purchases, money movement, contracts, deletion, and unknown action types unless the exact action is explicitly approved. Tests are in agent_runtime/test_approval_gate.py and run through the Agent policy tests GitHub Actions workflow.
 
-## 3. Safety and operating boundaries
+## What is not complete
+
 The system does not currently:
-- Verify a job vacancy, product demand, seller, supplier, affiliate commission, or payment method automatically.
-- Create accounts, apply for jobs, join affiliate programs, contact customers, publish listings/posts, accept orders, or take payments.
-- Privately deliver work to customers or make legal/commercial commitments.
-- Run continuously 24/7. GitHub Actions runs on a schedule or on repository events.
+- Run as a continuously available 24/7 worker. GitHub scheduled workflows run only at scheduled/event-triggered times.
+- Verify jobs, suppliers, product demand, current prices, affiliate eligibility, commissions, or PayPal payout support end-to-end.
+- Register accounts, join affiliate programs, publish public listings/posts, contact customers, accept orders, or take payments.
+- Privately deliver paid customer work.
+- Receive or transfer money through PayPal or Touch 'n Go.
 
-Human review and explicit approval are required for public posting, spending, contracts, account creation, customer commitments, and other consequential actions.
+## Hosting and cost protection
 
-## 4. Costs and credentials
-- The scheduled discovery and offline task-packet path use public feeds and GitHub Actions; GitHub usage limits apply.
-- Actual AI drafting requires an API key from a compatible provider and may incur provider charges. Do not add a paid key or enable paid billing unless the account owner explicitly chooses to do so.
-- Never place an API key in source code, an issue, a report, or a public file. Use GitHub Actions Secrets.
+A continuously running Render background worker requires a paid instance. No Render service is currently deployed in the connected workspace. The paid Render Blueprint manifest has been removed so this repository will not accidentally create a paid worker. No paid API key or subscription has been added. Do not deploy or enable paid services unless the account owner explicitly approves the cost.
 
-## 5. Current maturity
-Prototype / controlled test stage. The daily scan's Python research and content-generation steps have run successfully in prior executions, but a report-save conflict was observed and its retry logic was updated. The latest retry fix still needs a fresh successful run. The customer-task workflow has not yet been validated end-to-end with a test issue.
+The free scheduled workflow is the current operating mode. It is not equivalent to a phone-independent, always-on agent.
+
+## Before any commercial execution
+
+A real offer must be checked on its official source. Confirm Malaysia eligibility, applicable work/residency rules, payout method and threshold, fees, commission attribution, refund/chargeback rules, shipping, customs, and returns. Do not pay application fees, buy inventory, accept orders, or promise delivery based only on a search result. Keep spending, contracts, public publishing, and customer commitments behind explicit approval.
+
+## Current maturity
+
+Research and draft generation have been exercised and reports have been produced. The new safety gate and its automated tests have been added. The next major blockers are a private task intake/delivery channel, authenticated platform integrations, a persistent always-on runtime, and a verified payout/commerce setup. These cannot be truthfully marked complete without the required account access and, for continuous hosting, an approved hosting cost.
