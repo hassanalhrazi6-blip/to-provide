@@ -56,3 +56,17 @@ A real offer must be checked on its official source. Confirm Malaysia eligibilit
 ## Current maturity
 
 Research and draft generation have been exercised and reports have been produced. The task desk and approval gate have automated tests. The remaining major blockers are a private authenticated task intake/delivery channel, an AI reasoning/API integration for flexible task execution, authenticated platform integrations, persistent cloud storage, an always-on runtime, and verified payout/commerce setup. These cannot be truthfully marked complete without the required account access and, for continuous hosting, explicit approval of the exact hosting cost.
+
+
+## Arabic local dashboard (prototype)
+
+A simple mobile-friendly Arabic task dashboard is available in `task_dashboard.py`.
+Run it on a computer that has Python installed:
+
+```bash
+python task_dashboard.py
+```
+
+Then open `http://127.0.0.1:8765` in a browser on that same device. It supports creating tasks, viewing them, and changing their status. It uses the existing local SQLite task desk.
+
+**Important limitations:** it binds to localhost only and is not reachable from the internet or from your phone unless the server is running on that same phone (which is not currently packaged for Android). It has no login because it is deliberately local-only. Do not expose it publicly or change the bind address without adding authentication, HTTPS, and deployment hardening. This is a usable local prototype, not the deployed cloud dashboard or the always-on agent.
