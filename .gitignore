@@ -1,0 +1,10 @@
+# Runtime state and local/private data
+data/
+tasks/inbox/
+tasks/done/
+tasks/failed/
+tasks/.queue.lock
+__pycache__/
+*.py[cod]
+.env
+.env.*
