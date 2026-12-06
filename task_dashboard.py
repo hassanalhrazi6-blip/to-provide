@@ -71,7 +71,7 @@ class Handler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
         elif path == "/api/tasks":
-            with TaskDesk() as_unused() if False else _desk() as desk:
+            with _desk() as desk:
                 self.send_json(200, {"tasks": desk.list_tasks()})
         else:
             self.send_json(404, {"error": "Not found"})
