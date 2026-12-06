@@ -57,7 +57,8 @@ def main():
         try:
             scan_ok = run_step("market/opportunity discovery", "agent.py")
             content_ok = run_step("marketing content preparation", "content_factory.py")
-            status = "completed" if scan_ok and content_ok else "completed_with_errors"
+            queue_ok = run_step("safe task inbox", "task_inbox.py")
+            status = "completed" if scan_ok and content_ok and queue_ok else "completed_with_errors"
             print(
                 f"[{datetime.now(timezone.utc).isoformat()}] CYCLE {status}; "
                 f"scan_ok={scan_ok}; content_ok={content_ok}. "
