@@ -4,7 +4,7 @@ This repository contains a working research-and-drafting prototype plus a tested
 
 ## What runs without new payment
 
-- GitHub Actions performs scheduled opportunity scans at 09:00 and 21:00 Malaysia time (UTC+8), as configured in the existing research workflow.
+- GitHub Actions has a free scheduled cycle at 09:00 and 21:00 Malaysia time (UTC+8), plus a manual run button. Each cycle compiles the Python modules, runs the safety tests, scans public feeds, prepares marketing drafts, and uploads the two reports as a downloadable workflow artifact (14-day retention). Open the repository's Actions tab and select **Free scheduled agent cycle** to run it manually or retrieve the latest report artifact.
 - The scan searches public feeds for remote work, paid tasks, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related specialist work.
 - Candidate leads are written to reports/latest.md.
 - Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar are prepared in reports/marketing-starter-pack.md.
@@ -27,7 +27,7 @@ The system does not currently:
 
 A continuously running Render background worker requires a paid instance. No Render service is currently deployed in the connected workspace. The paid Render Blueprint manifest has been removed so this repository will not accidentally create a paid worker. No paid API key or subscription has been added. Do not deploy or enable paid services unless the account owner explicitly approves the cost.
 
-The free scheduled workflow is the current operating mode. It is not equivalent to a phone-independent, always-on agent.
+The free scheduled workflow is the current operating mode. It runs in GitHub's cloud at scheduled/event-triggered times and does not depend on your phone being on, but it is not a continuously running, always-on agent. Scheduled GitHub runs can be delayed, and reports are retained as workflow artifacts for 14 days.
 
 ## Before any commercial execution
 
