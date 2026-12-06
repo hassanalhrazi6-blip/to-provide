@@ -7,12 +7,16 @@ Security: binds to 127.0.0.1 only. It is not an internet-facing service.
 from __future__ import annotations
 import json
 import os
+import hmac
+import base64
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 from task_desk import TaskDesk, DEFAULT_DB, STATUSES
 
-HOST = "127.0.0.1"
-PORT = int(os.getenv("DASHBOARD_PORT", "8765"))
+HOST = os.getenv("HOST", "127.0.0.1")
+PORT = int(os.getenv("PORT", os.getenv("DASHBOARD_PORT", "8765")))
+AUTH_USER = os.getenv("DASHBOARD_USER", "")
+AUTH_PASSWORD = os.getenv("DASHBOARD_PASSWORD", "")
 
 PAGE = """<!doctype html>
 <html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -61,8 +65,36 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("JSON object required")
         return data
 
+    def authorized(self):
+        if urlparse(self.path).path == "/health":
+            return True
+        if not AUTH_USER or not AUTH_PASSWORD:
+            return HOST == "127.0.0.1"
+        supplied = self.headers.get("Authorization", "")
+        if not supplied.startswith("Basic "):
+            return False
+        try:
+            raw = base64.b64decode(supplied[6:], validate=True).decode("utf-8")
+            user, password = raw.split(":", 1)
+        except Exception:
+            return False
+        return hmac.compare_digest(user, AUTH_USER) and hmac.compare_digest(password, AUTH_PASSWORD)
+
+    def guard(self):
+        if self.authorized():
+            return True
+        self.send_response(401)
+        self.send_header("WWW-Authenticate", 'Basic realm="Freedom System", charset="UTF-8"')
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+        return False
+
     def do_GET(self):
         path = urlparse(self.path).path
+        if path == "/health":
+            return self.send_json(200, {"status": "ok"})
+        if not self.guard():
+            return
         if path == "/":
             body = PAGE.encode()
             self.send_response(200)
@@ -77,6 +109,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(404, {"error": "Not found"})
 
     def do_POST(self):
+        if not self.guard():
+            return
         if urlparse(self.path).path != "/api/tasks":
             return self.send_json(404, {"error": "Not found"})
         try:
@@ -88,6 +122,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(400, {"error": str(exc)})
 
     def do_PATCH(self):
+        if not self.guard():
+            return
         parts = urlparse(self.path).path.strip("/").split("/")
         if len(parts) != 3 or parts[:2] != ["api", "tasks"]:
             return self.send_json(404, {"error": "Not found"})
@@ -115,6 +151,8 @@ class _desk:
 
 
 def main():
+    if HOST != "127.0.0.1" and (not AUTH_USER or not AUTH_PASSWORD):
+        raise SystemExit("DASHBOARD_USER and DASHBOARD_PASSWORD are required outside localhost")
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print(f"Local task dashboard: http://{HOST}:{PORT}", flush=True)
     print("Local-only; not accessible from the internet.", flush=True)
