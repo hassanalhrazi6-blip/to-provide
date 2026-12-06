@@ -1,11 +1,23 @@
 services:
-  - type: worker
-    name: to-provide-agent
+  - type: web
+    name: freedom-system-dashboard
     runtime: python
+    plan: 0.5c-512mb
     region: singapore
-    plan: starter
     buildCommand: python -m compileall -q .
-    startCommand: python autonomous_worker.py
+    startCommand: python task_dashboard.py
+    healthCheckPath: /health
+    autoDeployTrigger: commit
     envVars:
-      - key: SCAN_INTERVAL_SECONDS
-        value: "21600"
+      - key: HOST
+        value: 0.0.0.0
+      - key: TASK_DB_PATH
+        value: /var/data/task_desk.sqlite3
+      - key: DASHBOARD_USER
+        value: admin
+      - key: DASHBOARD_PASSWORD
+        generateValue: true
+    disk:
+      name: freedom-task-data
+      mountPath: /var/data
+      sizeGB: 1
