@@ -1,0 +1,50 @@
+name: Free scheduled agent cycle
+
+on:
+  schedule:
+    # 09:00 and 21:00 Malaysia time (UTC+8)
+    - cron: "0 1,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: free-agent-cycle
+  cancel-in-progress: false
+
+jobs:
+  research-and-drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile agent modules
+        run: python -m compileall -q .
+
+      - name: Run safety policy tests
+        run: python -m unittest agent_runtime.test_approval_gate
+
+      - name: Scan public opportunity feeds
+        run: python agent.py
+
+      - name: Prepare Arabic and English marketing drafts
+        run: python content_factory.py
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-reports-${{ github.run_number }}
+          path: |
+            reports/latest.md
+            reports/marketing-starter-pack.md
+          if-no-files-found: warn
+          retention-days: 14
