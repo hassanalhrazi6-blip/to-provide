@@ -25,9 +25,9 @@ The system does not currently:
 
 ## Hosting and cost protection
 
-A continuously running Render background worker requires a paid instance. No Render service is currently deployed in the connected workspace. The paid Render Blueprint manifest has been removed so this repository will not accidentally create a paid worker. No paid API key or subscription has been added. Do not deploy or enable paid services unless the account owner explicitly approves the cost.
+A continuously running Render background worker requires a paid instance. A Render Blueprint configuration currently exists in `render.yaml`, but its first plan failed because Render requires payment information for the selected worker plan. The connected Render workspace currently has **zero deployed services**. No deployment has been approved and no charge has been made. Do not approve or deploy paid services unless the account owner explicitly approves the exact cost.
 
-The free scheduled workflow is the current operating mode. It runs in GitHub's cloud at scheduled/event-triggered times and does not depend on your phone being on, but it is not a continuously running, always-on agent. Scheduled GitHub runs can be delayed, and reports are retained as workflow artifacts for 14 days.
+The free scheduled GitHub Actions workflow is the intended no-cost operating mode. It runs in GitHub's cloud at scheduled/event-triggered times and does not depend on your phone being on, but it is not a continuously running, always-on agent. Its schedule is configured for 09:00 and 21:00 Malaysia time; actual successful execution must be confirmed from the Actions run history. Scheduled GitHub runs can be delayed, and reports are retained as workflow artifacts for 14 days.
 
 ## Before any commercial execution
 
