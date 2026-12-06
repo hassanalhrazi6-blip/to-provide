@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: to-provide-agent
+    runtime: python
+    region: singapore
+    plan: starter
+    buildCommand: python -m compileall -q .
+    startCommand: python autonomous_worker.py
+    envVars:
+      - key: SCAN_INTERVAL_SECONDS
+        value: "21600"
