@@ -8,7 +8,7 @@ This repository contains a working research-and-drafting prototype plus a tested
 - The scan searches public feeds for remote work, paid tasks, Arabic/English services, affiliate sales, design, digital products, ecommerce, suppliers, and food-related specialist work.
 - Candidate leads are written to reports/latest.md.
 - Arabic/English marketing drafts and a 14-day no-face/no-voice content calendar are prepared in reports/marketing-starter-pack.md.
-- A structured task-packet workflow is present for non-sensitive test tasks. GitHub Issues are public; never submit personal, identity, financial, password, or confidential information there.
+- A file-based task queue (`task_inbox.py`) now processes allow-listed local jobs from `tasks/inbox/*.json`, records results under `tasks/done/` or `tasks/failed/`, and runs during scheduled cycles. Supported jobs are opportunity scans, marketing drafts, or both. Each packet must explicitly set `approved: true`. This queue is repository-file based, not a private chat/API inbox. Do not put personal, identity, financial, password, or confidential information in this public repository.
 
 ## New safety controls
 
@@ -35,4 +35,4 @@ A real offer must be checked on its official source. Confirm Malaysia eligibilit
 
 ## Current maturity
 
-Research and draft generation have been exercised and reports have been produced. The new safety gate and its automated tests have been added. The next major blockers are a private task intake/delivery channel, authenticated platform integrations, a persistent always-on runtime, and a verified payout/commerce setup. These cannot be truthfully marked complete without the required account access and, for continuous hosting, an approved hosting cost.
+Research and draft generation have been exercised and reports have been produced. The new safety gate and its automated tests have been added. The next major blockers are a private authenticated task intake/delivery channel, an AI reasoning/API integration for flexible task execution, authenticated platform integrations, a persistent always-on runtime, and a verified payout/commerce setup. The file queue only runs three predefined safe local jobs; it is not able to accept arbitrary customer work or communicate with customers. These cannot be truthfully marked complete without the required account access and, for continuous hosting, an approved hosting cost.
