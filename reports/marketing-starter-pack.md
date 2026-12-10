@@ -1,6 +1,6 @@
 # Marketing and sales execution starter pack
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 This is a production-ready draft pack, not a claim that any product, affiliate link, supplier, or customer offer has been verified. Replace bracketed fields only after checking the official offer and its terms. Do not publish placeholder copy.
 
