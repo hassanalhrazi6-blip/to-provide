@@ -1,6 +1,6 @@
 # Multi-lane income and commerce opportunity scan
 
-Last scan: **2026-12-13 14:15 UTC**
+Last scan: **2026-12-14 02:45 UTC**
 
 Coverage: remote work, paid tasks, Arabic/English services, affiliate and commission sales, design, digital products, global ecommerce, supplier/fulfilment models, and food-related specialist work.
 
@@ -11,8 +11,8 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 ## Coverage by lane
 
 - **Remote work and paid tasks:** 8 candidate links
-- **Affiliate and commission sales:** 18 candidate links
-- **Design and digital services:** 20 candidate links
+- **Affiliate and commission sales:** 19 candidate links
+- **Design and digital services:** 22 candidate links
 - **Global products and ecommerce:** 45 candidate links
 - **Food and specialist opportunities:** 0 candidate links
 
@@ -41,7 +41,7 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 
 ### 4. Graphic Design Jobs: A Complete Guide to Building a Successful Creative Career in 2026 - dailycurrenthub.co.uk
 - Lane: Design and digital services
-- Published: 2026-12-02 (10 days old)
+- Published: 2026-12-02 (11 days old)
 - Source: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nbHc2Ri11VjNfSDg5dHZQeDJWalB3VDhzQ1ZGcUhYMXBXQjRCamM5blBwNVF1Mllvby1Band3T3hlS1VhaTJYUEtTekxYMHFtN2pmUjlGSC1aRmFVd0JR?oc=5
 - Matching terms: job, design
 - Summary: Graphic Design Jobs: A Complete Guide to Building a Successful Creative Career in 2026 dailycurrenthub.co.uk
@@ -154,7 +154,7 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 ### 20. Digital Dropshipping (2027): What It Is, Why It’s Appealing, Common Challenges, Popular Products, and How To Start - Shopify
 - Lane: Design and digital services
 - Published: 2026-12-01 (12 days old)
-- Source: https://news.google.com/rss/articles/CBMiYkFVX3lxTE10V2plTkloVjNhakI5aVJUYUI2UEtScFdFZm4wZGZ6RXU0SWNjMVdTazR3cGxsOS1DQnlZZGNuaFh6TDVoYnJKcE1rdlNmUk9zWThIRFdvbnNuOUJkU0VKYjlR?oc=5
+- Source: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWcUZQZkJMc3FmUGdWcFBmaGN5d3VpR1JOa1lHa09VQUE4TEwxUFJRVzBsT25pLXFKc21pUE11VGN3SFppNHdWQ3JGbTRCWGh6eXhUR2lybmZxaTZNNXQwVmtB?oc=5
 - Matching terms: product
 - Summary: Digital Dropshipping (2027): What It Is, Why It’s Appealing, Common Challenges, Popular Products, and How To Start Shopify
 
@@ -410,33 +410,33 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 - Matching terms: design
 - Summary: How to Learn Graphic Design: 7 Steps to Build Your Skills Coursera
 
-### 57. Unilode renews ULD partnership with Teleport - Air Cargo News
-- Lane: Global products and ecommerce
-- Published: 2026-11-18 (25 days old)
-- Source: https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0pZRC1PWkk1TEUwYmlTM1VwOEkyZ1lRNXlVVlBGRC1NLVpWWFhSREpweFNmTkVqRXBjUUJOUjJxRjQ4SnROWjFoZnViMXJLZ1FWb0lFV0JQVGN1a3U1OHhfY2Q1RXpSS256aDVubHotQ2tfVG9FQWEtc1I0N1FrOVFDWTJ3RmNtNHJWYVROTzdkZUFqa3FsU1ltSWJURXoteWpIOHN3?oc=5
-- Matching terms: partner
-- Summary: Unilode renews ULD partnership with Teleport Air Cargo News
-
-### 58. 8 Best Free Job Posting Sites - Forbes
+### 57. 8 Best Free Job Posting Sites - Forbes
 - Lane: Remote work and paid tasks
 - Published: 2026-11-15 (28 days old)
 - Source: https://news.google.com/rss/articles/CBMid0FVX3lxTFByR0xITllETHNWcWRWWVh4VU1rYndKMDg5QmJpcHNxc1dKTjQxak1wNS1nYXg4eVZfSlFFcXZzb1JraXVNX1hhOTk2X3Ryal9SNHZRN0REY2xHajVHQ2NlS0MxWTRHMWZYaHV2ZVVUVjlFazdRUGZ3?oc=5
 - Matching terms: job
 - Summary: 8 Best Free Job Posting Sites Forbes
 
-### 59. Knowing What Not To Stock Is the Future of E-Commerce | Opinion - Newsweek
+### 58. Knowing What Not To Stock Is the Future of E-Commerce | Opinion - Newsweek
 - Lane: Global products and ecommerce
 - Published: 2026-11-12 (31 days old)
 - Source: https://news.google.com/rss/articles/CBMimgFBVV95cUxPREdJN3YxRjhUNlBmWElmQ2M5QU9jUzZfY3ZTUURuV3pyN0FOSkVCbE1YZjFqUWx6NC1KbHZhR1BYLTlhS09ldk9ZMGhuMllvUldzSllSTzJGM2tYeWxzb0R0SXpZZlFwbEQ0RkVfNkVxREdZMVFRc2tHZnBaay03N1J0bmxWT3dGaUNPX0VFaXN6OVlCUFJib0Rn?oc=5
 - Matching terms: e-commerce
 - Summary: Knowing What Not To Stock Is the Future of E-Commerce | Opinion Newsweek
 
-### 60. 30 best freelance websites to find work in 2026 - Hostinger
+### 59. 30 best freelance websites to find work in 2026 - Hostinger
 - Lane: Design and digital services
 - Published: 2026-11-10 (33 days old)
 - Source: https://news.google.com/rss/articles/CBMicEFVX3lxTE9LWkJRYjl1UjJjbTJqQWlLN2hFYkdOMk91cEVFNUVGNGtiWk1JVUR5cGdudzJDSGhZc1hjNS1fRmNuLXpWOTRKMFFGX1huZ19OV0U4Ql9oREtPcUlUSWJQMjhhdk5udXBBeE5kellKMXE?oc=5
 - Matching terms: freelance
 - Summary: 30 best freelance websites to find work in 2026 Hostinger
+
+### 60. WPIC Marketing + Technologies: Interview With Co-Founder And CEO Jacob Cooke About E-Commerce Growth In China, Asian Markets And AI-Powered Retail - Pulse 2.0
+- Lane: Global products and ecommerce
+- Published: 2026-11-10 (33 days old)
+- Source: https://news.google.com/rss/articles/CBMigwFBVV95cUxNMG1sUlVsaE94MXJuZHc4VG1FdmN5eERoWVJWZHRKeGlFWUN5Z2kyNWQxRjk2Q0ppM1dWX0dtdkxVVDhWQkVCTjBMMzV3YVFEZXAwbzVoQll5NVpBREE4bm0xVzNzT2VYYTRpQ3JrdWhIaV80cDVTUkNqVksxVXNtbUpDTQ?oc=5
+- Matching terms: e-commerce
+- Summary: WPIC Marketing + Technologies: Interview With Co-Founder And CEO Jacob Cooke About E-Commerce Growth In China, Asian Markets And AI-Powered Retail Pulse 2.0
 
 ## Decision checklist before spending time or money
 
@@ -450,3 +450,8 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 ## Automation boundary
 
 This version researches and ranks public leads and writes this report daily. It does not open accounts, join affiliate programs, create or publish designs/listings, contact customers, accept orders, buy products, or move money. Those actions require suitable connected services, user-owned account access, and explicit approval where money, contracts, public posting, or customer commitments are involved.
+
+## Feeds that could not be reached
+
+- Remote work and paid tasks / "AI data annotation" remote Malaysia: HTTPError: HTTP Error 429: Too Many Requests
+- Remote work and paid tasks / "Arabic language" remote freelance jobs: HTTPError: HTTP Error 429: Too Many Requests
