@@ -1,6 +1,6 @@
 # Multi-lane income and commerce opportunity scan
 
-Last scan: **2026-12-28 23:04 UTC**
+Last scan: **2026-12-29 07:47 UTC**
 
 Coverage: remote work, paid tasks, Arabic/English services, affiliate and commission sales, design, digital products, global ecommerce, supplier/fulfilment models, and food-related specialist work.
 
@@ -11,9 +11,9 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 ## Coverage by lane
 
 - **Remote work and paid tasks:** 9 candidate links
-- **Affiliate and commission sales:** 26 candidate links
-- **Design and digital services:** 22 candidate links
-- **Global products and ecommerce:** 58 candidate links
+- **Affiliate and commission sales:** 22 candidate links
+- **Design and digital services:** 20 candidate links
+- **Global products and ecommerce:** 57 candidate links
 - **Food and specialist opportunities:** 0 candidate links
 
 ## Leads to investigate
@@ -27,14 +27,14 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 
 ### 2. Explore 6 Fully Remote Jobs Now at Content to Commas for Creative Professionals - Global South Opportunities
 - Lane: Design and digital services
-- Published: 2026-12-27 (1 days old)
+- Published: 2026-12-27 (2 days old)
 - Source: https://news.google.com/rss/articles/CBMib0FVX3lxTE4wSGNXM1l4OWh2YUc1UFRVX3k5TFF0Mk1hVTF5QmtMcDhXM2FGRFFPNFQxRmZJVG5uWDljaXI0amwxc09ZUUxVNHUwZzBZY1ZHbnlHcllHME91VklGa01VN1pyam1zVEZvMzJnQS11bw?oc=5
 - Matching terms: job, remote
 - Summary: Explore 6 Fully Remote Jobs Now at Content to Commas for Creative Professionals Global South Opportunities
 
 ### 3. 34 Real Work From Home Jobs Hiring Now (Earn $18–$35/hr) - MoneyPantry.com
 - Lane: Remote work and paid tasks
-- Published: 2026-12-22 (6 days old)
+- Published: 2026-12-22 (7 days old)
 - Source: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rSVVyU3lib1U5WFlJUUJ6c1dDZ2xreEY4UGdLOFBUT2hOcU9JUXNiZmx4d1QyZm5ITm45bHlHQzNiMmE0MGdtdVhQYmhTaXFpazI4VVRTcmFodTRNeERSbWQxZ1liQQ?oc=5
 - Matching terms: hiring, job
 - Summary: 34 Real Work From Home Jobs Hiring Now (Earn $18–$35/hr) MoneyPantry.com
@@ -53,145 +53,145 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 - Matching terms: supplier, paid
 - Summary: Alibaba Dropshipping in Malaysia: How to Start, Find Suppliers and Get Paid [2026] WorldFirst
 
-### 6. 25 of the Best Remote Jobs for Seniors and Older Workers - Money Talks News
-- Lane: Design and digital services
-- Published: 2026-12-14 (14 days old)
-- Source: https://news.google.com/rss/articles/CBMihAFBVV95cUxOOTdpVzdkMmZUZV9PaEl0aEJGNkpVUVBzYWxXUy1RR3hwbHB4WGlkMzFjbHVvWkhIRmlIcGprUElRNTRZbGluOWZpbGZ1S3o1QzU5WFN0T1ZhdUhSb0dLU3F3RzMyTk9WLW5pSi13elBaN24tWGFDaUNjcGM3LTgzdm9fLUs?oc=5
-- Matching terms: job, remote
-- Summary: 25 of the Best Remote Jobs for Seniors and Older Workers Money Talks News
+### 6. E-commerce facing new demands: Rapid and sustainable development. - Vietnam.vn
+- Lane: Global products and ecommerce
+- Published: 2026-12-29 (0 days old)
+- Source: https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0s1ZmtJRTZ5NzBMSGhuVEx6MEpZV25MQk9YRm1qY3BYODA3eG5TVF85T1JueDZpbmx3WDJTREtZX0xlbnJSWUZ2T1Q3SE92MlVLWXFXRlZXd2wwTlQwc2ZIU0hvSEhraTBhRHV4NTMyTGRlNzBvX25GUEVVRlBUVW5QTFFwdUZxN3p3TklUWkhodHAwdlE?oc=5
+- Matching terms: e-commerce
+- Summary: E-commerce facing new demands: Rapid and sustainable development. Vietnam.vn
 
-### 7. Graphic designer salaries in Nigeria varies by niche, plus the latest on building a portfolio - Legit.ng
+### 7. Btab Adds Suppliers With Over 10 Million Units in Stock - StockTitan
+- Lane: Global products and ecommerce
+- Published: 2026-12-28 (0 days old)
+- Source: https://news.google.com/rss/articles/CBMivgFBVV95cUxNZzFtTG1hSDFGbkZFNGZkalkzeTBrYzB4cTUteXpsTXI5Wm9YNmNFZGhFNUU0SEpDZ0Y4bUdMaUE0dkdna0FOd2g3TXVVcFRTalo5cFBDSkdRaHl3ZUY3YlZxYng5QVZHeVZDQkV3d21wYnZ0Zk80a0tXdk5qZC1fYjFtZTJBRWgtM2xKem5NeVhSMnBUT2tEajExYlNoRHRRMExsWVBXamVpQ0huajNCWFlCNG81TmEyRHg3X3dR?oc=5
+- Matching terms: supplier
+- Summary: Btab Adds Suppliers With Over 10 Million Units in Stock StockTitan
+
+### 8. Graphic designer salaries in Nigeria varies by niche, plus the latest on building a portfolio - Legit.ng
 - Lane: Design and digital services
 - Published: 2026-12-27 (1 days old)
 - Source: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlRZWjR1V1dWOGdiQ2d5VUpjTmM4Z25zSDFpQ1pEd3JLSk9CNmRwY3lGT0FMREptZUYyRG1tNW1MZ0FEQmpmT3Yza09lNmZvelcySGlwdG9EblVndUhZX1VEOVpFRlh6VjZBMnVMWGtDTTFCZnR5dXcwaUtwSWJuNmg1QzZhaDltdzIxX0ZYbGZ4U3hQZWhvaVh0QmFNZ0lnX20xakhhQW5OMzRYcVhlTEg1UWx1NWhtS2llLUo0SQ?oc=5
 - Matching terms: design
 - Summary: Graphic designer salaries in Nigeria varies by niche, plus the latest on building a portfolio Legit.ng
 
-### 8. Cross-Border E-Commerce: The 21st Century Spice Trade - Retail News Asia
+### 9. Cross-Border E-Commerce: The 21st Century Spice Trade - Retail News Asia
 - Lane: Global products and ecommerce
 - Published: 2026-12-27 (1 days old)
 - Source: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQXpGa1ZNNU1WMlhJYmtoY1dldjNYam9sQm0tWE91TzIwODg0NEdqdGJmTkw2MkhRdVBoVlkzSF9RZVhZbkpoMXJRQ3BmakIxUXNnQlFQWkhzcmduV3k4NnhJZUhGczhmUzRnSlJnR1hYMXAyeTE3dlZ0TEtEYUdYRXIwMGlBRW5WQ1VDWEtLamc3MU9IVHFMR0I1aW1CcUNORTJXcGRoaHJ6YUkwU2kwV3YzUXo1YnpzRTljNVVsdUZxWWRwcUxhUHJQMUV3WE5QRktENDVoMFdhaVRJNjNBdHE4ZFRoNktIWGdjY0hKdmpWMVQ1NVhLYQ?oc=5
 - Matching terms: e-commerce
 - Summary: Cross-Border E-Commerce: The 21st Century Spice Trade Retail News Asia
 
-### 9. 📣 Philadelphia Sales & Marketing Jobs With Multiple Openings - NewsBreak: Local News & Alerts
+### 10. 📣 Philadelphia Sales & Marketing Jobs With Multiple Openings - NewsBreak: Local News & Alerts
 - Lane: Affiliate and commission sales
-- Published: 2026-12-25 (3 days old)
+- Published: 2026-12-25 (4 days old)
 - Source: https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTFUTElzSVNvckNPMmdDQUhBcmlLT1BpdTJIaHBLNElRUkpJYnUyWXUyRVV5b05rNy1xT0N1RURtSTNGZ1VENEF4N0dHVlc5T3ptR012S0xUYzUwYU9PMnhBR0Zfd0dhbmk3UXRvcWZtTHUyaXg2bjljWjc4WGE0UmlTTDVvRkhEa0tLYzA0dS1kUXJDQTdBN0o1SlhsWEo1aFdMd2ZsRjBQaFZuOUU4UnNIdGhZcFIxTHlXU1RHa1ItZXNXYzJvOXNYaFl2dWc?oc=5
 - Matching terms: job
 - Summary: 📣 Philadelphia Sales & Marketing Jobs With Multiple Openings NewsBreak: Local News & Alerts
 
-### 10. Product-review tasks used to dupe housewife of RM84,400 - The Sun Malaysia
+### 11. Product-review tasks used to dupe housewife of RM84,400 - The Sun Malaysia
 - Lane: Remote work and paid tasks
-- Published: 2026-12-24 (4 days old)
+- Published: 2026-12-24 (5 days old)
 - Source: https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDJRQnRQSjFScnplVjRxeU1QMXNzSC1HbFBvcFlCekZPcENjLWJGbE5aaHdqN0RLakRoQWVZQWFaODB3cndFVkxSQmFFLTd4R2NoY3Bzb29aWXhTbU1xNlBRZlR1ZjVsVF9WcmxfVHFhNkdFblpTOC1fMnRuanA4cXFucmM?oc=5
 - Matching terms: product
 - Summary: Product-review tasks used to dupe housewife of RM84,400 The Sun Malaysia
 
-### 11. Affiliate Marketing Apps: 8 Best Shopify Options (2026) - Shopify
+### 12. Affiliate Marketing Apps: 8 Best Shopify Options (2026) - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-23 (5 days old)
 - Source: https://news.google.com/rss/articles/CBMiY0FVX3lxTE44U0xXZXg0X1pJQ0RXcmoxMHE3M1Y5U1dFdW9tYWE2SkxYNVFEYkdLWkZpTkNuS3RndDAxQ3ZwaEgzSVlqb2s5dHFZSFRoS0YwYWxnU3ZiRDlfaG5uWlpjeE9kUQ?oc=5
 - Matching terms: affiliate
 - Summary: Affiliate Marketing Apps: 8 Best Shopify Options (2026) Shopify
 
-### 12. Top Online Shopping Categories (2026): 7 Revenue Leaders, US Rankings, Growth Trends, and Ecommerce Uses - Shopify
+### 13. Top Online Shopping Categories (2026): 7 Revenue Leaders, US Rankings, Growth Trends, and Ecommerce Uses - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-23 (5 days old)
 - Source: https://news.google.com/rss/articles/CBMia0FVX3lxTE5iTi1BcmtMUVpKc1lfWkdCZ0l4Nm1xNTBSdEdtWkRFUHBCdHdjUVlGRmo1VzVHUEJjRW96WjF1eGc5V3ZtQVpiTXJiNHlVZndFclVNTjFBSzRmYmpRM0czRzU4ek9xd0pUWnRJ?oc=5
 - Matching terms: ecommerce
 - Summary: Top Online Shopping Categories (2026): 7 Revenue Leaders, US Rankings, Growth Trends, and Ecommerce Uses Shopify
 
-### 13. 26 Cup Design Ideas for Selling Online (2026) - Shopify
+### 14. 26 Cup Design Ideas for Selling Online (2026) - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-23 (5 days old)
 - Source: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4ZWJGcmcxbEtybmJOTXRoSG1TajBhYzFBZkhNdWlnYkR3ckp5VG5ha2JMX2VyVkpiSmRKZVlqbHpoWmktM205Y0tpdjl1T0xSVEpjUEp4RFdqRFNW?oc=5
 - Matching terms: design
 - Summary: 26 Cup Design Ideas for Selling Online (2026) Shopify
 
-### 14. Work-at-Home Jobs for Moms: Legit Ways to Earn From Home - MoneyPantry.com
+### 15. Work-at-Home Jobs for Moms: Legit Ways to Earn From Home - MoneyPantry.com
 - Lane: Design and digital services
-- Published: 2026-12-22 (6 days old)
+- Published: 2026-12-22 (7 days old)
 - Source: https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4SkZEd3BHNVdYcTUzZzZsMkdUb2lhWGhzNWRFNnNtWmxYQl9QdWtQQkFPTzFpSUtQRUhLd0Q0LXExMEFIZTI1a3YyNUxNaUJYRHFXVzNKS2lXY3JuS0t0aA?oc=5
 - Matching terms: job
 - Summary: Work-at-Home Jobs for Moms: Legit Ways to Earn From Home MoneyPantry.com
 
-### 15. 21 Best Freelance Websites to Find Work in 2026 - MoneyPantry.com
+### 16. 21 Best Freelance Websites to Find Work in 2026 - MoneyPantry.com
 - Lane: Design and digital services
-- Published: 2026-12-21 (7 days old)
+- Published: 2026-12-21 (8 days old)
 - Source: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZMGFLaW1sQ0c3dU1UY2dmQTByY0hzZUJ5RGp1ZDV0NC1KNm5UTVRfTWdfSUh3OXlHSG5lN21lVU9pNEVfcFlOUUQwczd3SWZqbFpuZmVscnk?oc=5
 - Matching terms: freelance
 - Summary: 21 Best Freelance Websites to Find Work in 2026 MoneyPantry.com
 
-### 16. Alibaba vs AliExpress: Which is better for sourcing products to Australia? - WorldFirst
+### 17. Alibaba vs AliExpress: Which is better for sourcing products to Australia? - WorldFirst
 - Lane: Global products and ecommerce
 - Published: 2026-12-20 (8 days old)
 - Source: https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0ZVUTdiX0RwSEMyZHo1MnAzVnNRSXVoVTFvcUdnS1FCdTFFSGsxNWpfdjhscGZSODJ6Tl9yZGhiLXVDRHRrdzJGQnNUUzJWcGQwd09tYXNTWmI1Z2M5RWRqYS14cFZ5Q3ZBMEpwd0dtRnlnd2l2ZzNqMzlrT3liRGVON3FiYzBJcGFxMw?oc=5
 - Matching terms: product
 - Summary: Alibaba vs AliExpress: Which is better for sourcing products to Australia? WorldFirst
 
-### 17. How to sell digital products online in South Asia - WorldFirst
+### 18. How to sell digital products online in South Asia - WorldFirst
 - Lane: Design and digital services
 - Published: 2026-12-19 (9 days old)
 - Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGI1dUVCVUhLV2gwR0ZNd0FsYmZUbnJEQ0JvM3FXMjZFR3VNRVM4TTJFNDR4UmR2bE5oeUM3a2FkUER4MlJySE9HTnZnV0lJOHBMekR4TkpvQUJ0cEM1aHBFZm1tVDZhRGdRZU5OWUhneEtFTGxaLWV0TkdmcWUxcFIyamQ4NDhkaEpaYi1OSXJzeTQybWwtTQ?oc=5
 - Matching terms: product
 - Summary: How to sell digital products online in South Asia WorldFirst
 
-### 18. How to buy products from 1688 to New Zealand? - WorldFirst
+### 19. How to buy products from 1688 to New Zealand? - WorldFirst
 - Lane: Global products and ecommerce
 - Published: 2026-12-19 (9 days old)
 - Source: https://news.google.com/rss/articles/CBMimgFBVV95cUxQcE90M1YzX25WdHhydlF4UjYtS0FIWkh0X3NwVUg0NHdpWGpkRnpmWEtjcktiRGRuOEU4VkxUQS1kbXM5UFNzTjROWTZWZ0FpTHpvNEFwVXZQWnBJQlNfcDFHMEtLSWJhMm9OZF9VdTh2WjU5UklVa0R0VVJfVkx3WnA2OThNeTlpYzItSElCajVkam9uR09CNE13?oc=5
 - Matching terms: product
 - Summary: How to buy products from 1688 to New Zealand? WorldFirst
 
-### 19. WAGGGS is Hiring: Fundraising Administrator, Governance Manager and Capacity Building Administrator Vacancies - Global South Opportunities
+### 20. WAGGGS is Hiring: Fundraising Administrator, Governance Manager and Capacity Building Administrator Vacancies - Global South Opportunities
 - Lane: Remote work and paid tasks
 - Published: 2026-12-18 (10 days old)
 - Source: https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVHk2Uy1hUmpxV2xUV1RhNkxLSkVCcFFFa09WdFFyUHR4OThzVUlFZnljTXVXUVhIRmtMNGtNNnBKYmU3eDBWS1FnRkpxZ3o0V2lXVkZoU0FZY3FjRS1SWGRtN1FWV0JlLVgwbnJR?oc=5
 - Matching terms: hiring
 - Summary: WAGGGS is Hiring: Fundraising Administrator, Governance Manager and Capacity Building Administrator Vacancies Global South Opportunities
 
-### 20. How to sell on TikTok Shop Malaysia [2027]: Complete seller guide - WorldFirst
+### 21. How to sell on TikTok Shop Malaysia [2027]: Complete seller guide - WorldFirst
 - Lane: Affiliate and commission sales
 - Published: 2026-12-18 (10 days old)
 - Source: https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUtWNUFvWXJ5VU9ZVFlxY283M2IzMkxEWWRTRGpxUW83XzBxM19sRVpMTUdfT2k4b0V3QzRHa3ltQ1FaYkNnRVhnNlJHUnI4NmJPYlUxNm14cWNUTG82SzlrQVhSNnlmWVNNLTRObXlDZktuZ1dGMzV3aU0yYm1ndHdwMjVnUFFTdWtGMl9xR2pPY2ta?oc=5
 - Matching terms: seller
 - Summary: How to sell on TikTok Shop Malaysia [2027]: Complete seller guide WorldFirst
 
-### 21. Ideas for Products To Sell Online: Trending Categories in 2027 - Shopify
+### 22. Ideas for Products To Sell Online: Trending Categories in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-18 (10 days old)
 - Source: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWWkZ2TU5KbDVFbWcydmd2dlJBRHZZMnh0NDFGakZ1ckpMQ2ZDUDhOY0lrUW9fUGppMmRTRTBaZHFVMWVIV1g2dGxORWhGNF9NZlpNVnlnWmk?oc=5
 - Matching terms: product
 - Summary: Ideas for Products To Sell Online: Trending Categories in 2027 Shopify
 
-### 22. Top 10 Chinese Marketplaces for Malaysian SMEs in 2026 - WorldFirst
+### 23. Top 10 Chinese Marketplaces for Malaysian SMEs in 2026 - WorldFirst
 - Lane: Global products and ecommerce
 - Published: 2026-12-18 (10 days old)
 - Source: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTd6NEdkejBrVER3VF9tcDN2RGZxT1Q5a3hYa0YtT3MzUDhHc2hqdHVtYkpOMkF3dkpsZWdiLUY3Z0VTZXBCTGwxSzZDdi1ZNUVMbDN6UHBJQXFpdWFiTXpBNlZSMy1IRjBzaUlCemc2QW1EX29EclBPQWw0LWNqb1IycXBEeG1FczZqZ2JGcw?oc=5
 - Matching terms: marketplace
 - Summary: Top 10 Chinese Marketplaces for Malaysian SMEs in 2026 WorldFirst
 
-### 23. Molecular Diagnostics Market Report 2026-2031, By Product & Service, Test Type, and Geo - MarketsandMarkets
+### 24. Molecular Diagnostics Market Report 2026-2031, By Product & Service, Test Type, and Geo - MarketsandMarkets
 - Lane: Global products and ecommerce
 - Published: 2026-12-18 (10 days old)
 - Source: https://news.google.com/rss/articles/CBMijgFBVV95cUxOMERSRWo0RWNiRldjNnlvQThnakNOR05BOFhhVzlNeWprcFN4UEpUM3RsOTlDaFJqWEF1YXBJM2dVb3pSczdVSFFzblBIRFVydkpGbmVqV1NBT3pWbDlrNzlEU1N4bzJXMHN0eFU5QnAxZ1FZNjg2UG1DS1dTYnBwSDJzY3lsLThhYzZtZkh3?oc=5
 - Matching terms: product
 - Summary: Molecular Diagnostics Market Report 2026-2031, By Product & Service, Test Type, and Geo MarketsandMarkets
 
-### 24. 10 Best Dropshipping Suppliers in the UK for 2026 - WorldFirst
+### 25. 10 Best Dropshipping Suppliers in the UK for 2026 - WorldFirst
 - Lane: Global products and ecommerce
 - Published: 2026-12-17 (11 days old)
 - Source: https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmVVaFJ0U0YtWnZnU3NIVlBVRnRSMDJOd01qLUNXR0I3U0ttYlgyS1dGc214elFmUThWYkRsTUx3YXZJSGtfV2VQTGstQU9RQVVtak9naVY2VEkteTJDQUhqRXdaeUw3dVU4OWR0NW5RM2dfX2NxVk11NFlLejRZa2NpTm92UQ?oc=5
 - Matching terms: supplier
 - Summary: 10 Best Dropshipping Suppliers in the UK for 2026 WorldFirst
-
-### 25. Private Label Products: How to Start Selling (2027) - Shopify
-- Lane: Global products and ecommerce
-- Published: 2026-12-15 (13 days old)
-- Source: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QbFhwX3pLQmo4WlZCWXFsS2ZLbHNsZE5nWFRSZ2wzLV95SFJxSkpOck5zeExfTVU1NFBXOENiVVlyTVloYUg0VlZhcXgwRTFYUTdoRFRaY0M?oc=5
-- Matching terms: product
-- Summary: Private Label Products: How to Start Selling (2027) Shopify
 
 ### 26. Top 15 Ecommerce Companies in India (2026) - Updated - ClickPost
 - Lane: Global products and ecommerce
@@ -216,7 +216,7 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 
 ### 29. 10 Remote Jobs That Pay Well and Let You Work From Home - Vocal
 - Lane: Design and digital services
-- Published: 2026-12-06 (22 days old)
+- Published: 2026-12-06 (23 days old)
 - Source: https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDF1WThSTkIwUkpKeDkwcVlVbXRpU0tUcFcwQVI5MERYNHBJVExEellocVVSSDZDeEM4OV9lYUQ4U3ppcFFEbVhWaTVmenphRmRPUDNJc00tUm1KejR2Um5QQmsyT1h6SmFQNVd3cHBTQlI0MEdwdXcwbzlQbVBsU1NHMnVDUWN2ZkVfTw?oc=5
 - Matching terms: job, remote
 - Summary: 10 Remote Jobs That Pay Well and Let You Work From Home Vocal
@@ -265,28 +265,28 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 
 ### 36. AliExpress and YouTube Announce Global Strategic Affiliate Partnership - The Malaysian Reserve
 - Lane: Affiliate and commission sales
-- Published: 2026-10-20 (69 days old)
+- Published: 2026-10-20 (70 days old)
 - Source: https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3IxX2dLVkdwY3cyRHNJMWtlcjlGXzVNVXNoMU5TSFZ1RFJUYXRmQmNGWnJUTVpULXZvMG5FeWVaaGM5WVVTM3EzZkdZV2ZpYWEwQlNXTmgyQVdINGZQUnpiSXI3a2wtSEZwaXc3TVIyUlRTQ0xhbEhTbFNNOWVQRVZxM3UtNEtnNVhhN3FVdzRubFdnbndTNFMtVkxkNzVDb2pLM3JsOUI4ZmRFaXYxSHVYSWs?oc=5
 - Matching terms: affiliate, partner
 - Summary: AliExpress and YouTube Announce Global Strategic Affiliate Partnership The Malaysian Reserve
 
 ### 37. How To Work From Home: Tips & Remote Jobs (2026) - Shopify
 - Lane: Remote work and paid tasks
-- Published: 2026-10-18 (71 days old)
+- Published: 2026-10-18 (72 days old)
 - Source: https://news.google.com/rss/articles/CBMiY0FVX3lxTE54UkhGUXV1VnE1akhsU3BmNGtCczBBclpZb3BhQUJJZjRPUl9TN2FNZDU2ZWU2NzZzN2F0RTNqYVd5MGR0MTlxZncyQ1poSmhkdEdrSGQ3eUhtQ3VrUXh1OFZpNA?oc=5
 - Matching terms: job, remote
 - Summary: How To Work From Home: Tips & Remote Jobs (2026) Shopify
 
 ### 38. How To Work From Home: Tips & Remote Jobs (2026) - Shopify
 - Lane: Remote work and paid tasks
-- Published: 2026-10-18 (71 days old)
+- Published: 2026-10-18 (72 days old)
 - Source: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVajFUN1k2bGQtY2dTODQ0ZXBmUU9BU01jNW9qTGdPTjZlZDZ0QXl0b2RsdjVMcTNnQUR1YW5kamxZX24tNUEyc2xIMTd0enFCYjROSktUdUFKUWxLaENGdWVqSQ?oc=5
 - Matching terms: job, remote
 - Summary: How To Work From Home: Tips & Remote Jobs (2026) Shopify
 
 ### 39. How To Work From Home: Tips & Remote Jobs (2026) - Shopify
 - Lane: Design and digital services
-- Published: 2026-10-18 (71 days old)
+- Published: 2026-10-18 (72 days old)
 - Source: https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tbUU4Y2lEdUhlbFg5R2RrM0xDcVBIZi1qaV95VkRTS0wyendzS2RlaXJxTGowSklmeTFfUXpZd0hGZWtBcHRkSlBja2VDVnlWMmJCQWpULWhDYllsdHVV?oc=5
 - Matching terms: job, remote
 - Summary: How To Work From Home: Tips & Remote Jobs (2026) Shopify
@@ -298,145 +298,145 @@ Freshness filter: results older than 75 days are excluded when a publication dat
 - Matching terms: affiliate
 - Summary: Top Affiliate Programs For Your Small Business Startups.co.uk
 
-### 41. 5 Reasons to Use an Ecommerce Virtual Assistant (2026) - Shopify
+### 41. 5 Reasons to Use an Ecommerce Virtual Assistant - Shopify
 - Lane: Remote work and paid tasks
 - Published: 2026-12-10 (18 days old)
-- Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3aXdEVGZCV29NMEZNSGZTWnFwU056dndydnZveU1rQ3RsZE5aUVFCLUctbVk2YmR6aDFObXcwZjl2TFVEY2o2aFROQXU1bzI4Tm1JVklvakdEbE1tek8tbWNDRmdqMGc?oc=5
+- Source: https://news.google.com/rss/articles/CBMia0FVX3lxTE1VOVVaUFBiczRHV0g0bVVLMTRmVWtqNkcyUWp2eHkxckpMYXBsX1FxY1JpYVZ0d1pHVnprSTJ6RUpBdGxnSWZOR2xGMlJaQWJJazY1Q01xYWtIRTRDUnhzbmNrOFlNU3p0X0hj?oc=5
 - Matching terms: ecommerce
-- Summary: 5 Reasons to Use an Ecommerce Virtual Assistant (2026) Shopify
+- Summary: 5 Reasons to Use an Ecommerce Virtual Assistant Shopify
 
 ### 42. Retail Affiliate Programs: The Complete Guide for 2026 - Shopify
-- Lane: Affiliate and commission sales
-- Published: 2026-12-10 (18 days old)
-- Source: https://news.google.com/rss/articles/CBMibkFVX3lxTE83SkNURlFlUmtLd1VKM2pHdXNsQ2xrdl80VXM2WDI0UmdHcWcxRzVaeWNsajNPRVhCNHlPZ0RZbHYxOGludFVEQ1JrS004bTlFUjRxQm1JX3Fub09nUXVwQXp0RTJRdG1heG51cV9R?oc=5
-- Matching terms: affiliate
-- Summary: Retail Affiliate Programs: The Complete Guide for 2026 Shopify
-
-### 43. How to sell on Temu UK: A step-by-step seller guide - WorldFirst
-- Lane: Affiliate and commission sales
-- Published: 2026-12-10 (18 days old)
-- Source: https://news.google.com/rss/articles/CBMiiAFBVV95cUxObnZFTW5pMXNEbThfSmgwcGNWaFhzd0JPNUtJTUo1blVoRE9JYlFIS2FmQ1hlV1ZOUUE3RlFFUW1QNFJCNThPQ05lVFZ6Tmc2TDJNUkRwMDFHZmRZQWhxR3N3RVdiMm5DWk44X1haY0JkRnREZktfMEI0VmlkVWRtc0tkSXR5RE9R?oc=5
-- Matching terms: seller
-- Summary: How to sell on Temu UK: A step-by-step seller guide WorldFirst
-
-### 44. Retail Affiliate Programs: The Complete Guide for 2026 - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMickFVX3lxTE94b0x1Tms3b05YcWs1SnQwQUVjT3M2VmR3RlJoeGc5SVRsSU93anBTZ3ZyLW51NWROR0dHdV9PTWJOYUhmTjhFSHE0eDVXb1VWUENPMTZiUVh6WDBrUnlmWnFaQzJSS2VIY3huX0JHUUI1QQ?oc=5
 - Matching terms: affiliate
 - Summary: Retail Affiliate Programs: The Complete Guide for 2026 Shopify
 
-### 45. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
+### 43. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vd0NQVm9CbGsxR0RvbVg4SWdCTm83OHNlc1c4cmVXTmE5LWV1TXBLRmt2NHEtVEo2aXl3OExxZHh3cHZvVGVFcHlfbksyVmhDUjRZN3VmbnY4WTVndG5ILVhaUTY4Qk0?oc=5
 - Matching terms: product
 - Summary: 25 Best Print-on-Demand Products to Sell in 2027 Shopify
 
-### 46. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
+### 44. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SRllqZ0dCaFFYZlhTdkxXNC01amI2V1lxeFJNWENneGxjdmlnTV8wNGI3bW1WMUNEZkpLQmtiZl9lMWdjMHU5OW5yUXRoaEJocWdDRS03MXVLRWFFbEg2dUMyRk5NVms?oc=5
 - Matching terms: product
 - Summary: 25 Best Print-on-Demand Products to Sell in 2027 Shopify
 
-### 47. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
+### 45. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VN1pzZXVOamI3T0pxTFlUZkI5NjhzOURqcUZSUG42Xy0tQ05nQmlSMGFILVhKdUNPdW5ENHRiX1FCMzRKWmN6b0lNa3lHTUNKU1E2a1k0UDRHeGF3dThQU09YdnM5MU0?oc=5
 - Matching terms: product
 - Summary: 25 Best Print-on-Demand Products to Sell in 2027 Shopify
 
-### 48. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
+### 46. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01WUVwNlZtZkZUZHItU3pCaEVHNWxTVzd2UVhfeHIyd2JVR3NuQ2NidmVUTTQ1MXNXTHBaZF9jUlNZd3FRSFhnc243Vm4za05LYmw3VVhHbVhMdWdWNTlkWjRFN2V3Nk0?oc=5
 - Matching terms: product
 - Summary: 25 Best Print-on-Demand Products to Sell in 2027 Shopify
 
-### 49. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
+### 47. 25 Best Print-on-Demand Products to Sell in 2027 - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-10 (18 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQzFGc0g0b1JGeXRBcDdEUnZLZnFwQkhiNU5MeUswNV9YQl83dm1jNTh1VWN1RjN1MDdVNU40dlB3S3Z5a04zUlFYUHYwTmc1MzlfU08zUDhWRlV5WHoySFlrejdmeGs?oc=5
 - Matching terms: product
 - Summary: 25 Best Print-on-Demand Products to Sell in 2027 Shopify
 
-### 50. Graphic Design Market Analysis, Outlook, Share 2035 - Market Research Future
+### 48. Graphic Design Market Analysis, Outlook, Share 2035 - Market Research Future
 - Lane: Design and digital services
 - Published: 2026-12-08 (20 days old)
 - Source: https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYmZoWkd2MTdJYTl0ZGNhVG1GcW5TVFpKOFR1SnFpUDZsdmdzYkJvQ1QyTzFGaURkcWF6ZHJOUTJza204cjUwRWUtR2pUM3FwbzExY25wNnJwcGhraldjYVU2VjVSTl85cEx3bjEtcEpkRlQ0OEh6a21RTXA?oc=5
 - Matching terms: design
 - Summary: Graphic Design Market Analysis, Outlook, Share 2035 Market Research Future
 
-### 51. Alibaba Alternatives: 12 Best Sites for Product Sourcing (2026) - Shopify
+### 49. Alibaba Alternatives: 12 Best Sites for Product Sourcing (2026) - Shopify
 - Lane: Global products and ecommerce
 - Published: 2026-12-08 (20 days old)
 - Source: https://news.google.com/rss/articles/CBMiXkFVX3lxTE02R1cxYUhGeEpqWWNWeVdxOU9PR1lCTnJCVVgxZ1RzNGJxakNwRzdrMlhoZGg1NG5LYnpsVDVFWEthWnBXN0tzUlprUDlqNmtMQVNxUG5XVmxyVW1vRlE?oc=5
 - Matching terms: product
 - Summary: Alibaba Alternatives: 12 Best Sites for Product Sourcing (2026) Shopify
 
-### 52. How to make money on TikTok [2027]: A guide for Malaysian creators - WorldFirst
+### 50. How to make money on TikTok [2027]: A guide for Malaysian creators - WorldFirst
 - Lane: Affiliate and commission sales
 - Published: 2026-12-07 (21 days old)
 - Source: https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJwdEs5VkFzQXBtZTJZemJrOUxBLVdKVGdCZE5nQWJWTVptUktmbFhVcEM3SmlveGdzUlJvcjhIYzVvNVMybXVYNmJEY3M5cTZMRGZfaUlNeHlPdjdSeDdOSmhGSjlTa0tjUEdnajRNNWdBNzZFTGNVWGlNTzAtOFNzYThuaGw5cy12dDAwd0Y5bVZGRmtlRnczUDR2R28?oc=5
 - Matching terms: creator
 - Summary: How to make money on TikTok [2027]: A guide for Malaysian creators WorldFirst
 
-### 53. Ecommerce Platform Market Size, Industry Share | Forecast, 2026-2034 - Fortune Business Insights
+### 51. Ecommerce Platform Market Size, Industry Share | Forecast, 2026-2034 - Fortune Business Insights
 - Lane: Global products and ecommerce
 - Published: 2026-12-07 (21 days old)
 - Source: https://news.google.com/rss/articles/CBMifEFVX3lxTE9POTVJS3g5SVd5M2pVRXpZNVJ3S01IeXFfX0dNUDFkWDZ6clR1NDVhZTNvWXZtZDEyUDZ1YVJqd2JuMUw5d2s1c3VxNkVqWGZtdktqV3ZQcWlPWmVmOVI0Y0JlcmxsVEZzSzlJNExWWURJNV83UVplU1RzbDI?oc=5
 - Matching terms: ecommerce
 - Summary: Ecommerce Platform Market Size, Industry Share | Forecast, 2026-2034 Fortune Business Insights
 
-### 54. Automotive E-Commerce Market Size, Global Report [2034] - Fortune Business Insights
-- Lane: Global products and ecommerce
-- Published: 2026-12-07 (21 days old)
-- Source: https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGlZVnlmX2ZJWHVCODlOSjZlX2xsRVlTVkw3N1pjN3h3TnQ4elU2Um1tc2V0SUVCWmVKMU96dHVIWUJMeFBzWXZaTFNZTEh4RkdFZHdHOXF5b211VHY4TjM3WGZQZHQ3V3l3cTNjd1lONjNFbVR2Y2ZBOVFrRWQ3OQ?oc=5
-- Matching terms: e-commerce
-- Summary: Automotive E-Commerce Market Size, Global Report [2034] Fortune Business Insights
-
-### 55. Affiliate Marketing Apps: 8 Best Shopify Options (2026) - Shopify
+### 52. Affiliate Marketing Apps: 8 Best Shopify Options (2026) - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-04 (24 days old)
 - Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6ZDlUdnFpRkdJbjBRVUNkNFZWd2M2eVZNbnd5MFJ3RERfRGtOSk5iMlRrNk9Rb1RpSjRYWFgxT2piWEpNQ1NELVFZalBTeVo3bWs1QlZOaEdGV1lCVzNVWGp5Qlo0eXc?oc=5
 - Matching terms: affiliate
 - Summary: Affiliate Marketing Apps: 8 Best Shopify Options (2026) Shopify
 
-### 56. What Is TikTok Shop? How It Works for Sellers (2026) - Shopify
+### 53. What Is TikTok Shop? How It Works for Sellers (2026) - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-03 (25 days old)
 - Source: https://news.google.com/rss/articles/CBMiW0FVX3lxTE14TTlHY0NBUWxsRE1jLW1BS3RkZ2Z5V09PRDd6WFU5b2g1b09PeldvTk1mSWx4YVZZdjJqQWtUX2NTUHkxQlJGY19yWkJqeW45endfc0pDM1BHR2M?oc=5
 - Matching terms: seller
 - Summary: What Is TikTok Shop? How It Works for Sellers (2026) Shopify
 
-### 57. Instagram Affiliate Marketing: How to Start in 2027 - Shopify
+### 54. Instagram Affiliate Marketing: How to Start in 2027 - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-02 (26 days old)
 - Source: https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTEZzTzhheFRTUHB1dVZGY09ORVBPV3NHOXMwaFlldFRIV1NtQ1V4QXE1UUNwMWpuWVp2QmpESFFrbHQ5bWtsOV9zUTREZUwySEhIYU9kVmhfQnhybFE4cE1JT3VwdDZ5Rm55d0Nn?oc=5
 - Matching terms: affiliate
 - Summary: Instagram Affiliate Marketing: How to Start in 2027 Shopify
 
-### 58. How to Start Affiliate Marketing With No Money in 2027 - Shopify
+### 55. How to Start Affiliate Marketing With No Money in 2027 - Shopify
 - Lane: Affiliate and commission sales
 - Published: 2026-12-01 (27 days old)
 - Source: https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVGh1MDBOcnV5VkVZR1JTVGVLVm1uZEZ4cEdBVzlPRWpoZ1NLVU1EWXRRY212M1hXQVRnem1NRmZSVlExYU1PaFVuTVdlcXg2YVBEVzhVSFpNTmVGMVlsMlhVc3Y4OXdLRnhDeEJxRFZCUWtadDZPWC03bw?oc=5
 - Matching terms: affiliate
 - Summary: How to Start Affiliate Marketing With No Money in 2027 Shopify
 
-### 59. Affiliate Marketing Trends: 8 Key Shifts (2026) - Shopify
-- Lane: Affiliate and commission sales
+### 56. 11 Best Digital Products to Sell Online in 2026 - Shopify
+- Lane: Global products and ecommerce
 - Published: 2026-12-01 (27 days old)
-- Source: https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcmx0M21CcEpBRGhOazFVZklsR2w3XzY5ZG4xQVNaUmtaNFNQVnBoLUo5SUdWLXRSN1VGWC1YOWRSSXA0M040Z3FCYm1qTUYyNEE2Z2JJX1VNVjJaYkluR2pBRW41bGFEM3c?oc=5
-- Matching terms: affiliate
-- Summary: Affiliate Marketing Trends: 8 Key Shifts (2026) Shopify
-
-### 60. 11 Best Digital Products to Sell Online in 2026 - Shopify
-- Lane: Design and digital services
-- Published: 2026-12-01 (27 days old)
-- Source: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUV2RFWFZXbzJnZlhNd1pUQWJBdFo1RmhlQlVLTy12Smw1RzFJTjdGeldaYVVvSjg0WGVrZFBoYU1oWjdpVVk0YWl2ekpVT05fSDlSdDZISVlXMFVQ?oc=5
+- Source: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SbkRTVHJMMEhBZHcxd0RRWU13QmhER1I1bV93OHJLZXNlNzNMLUh5cjAtNzVpOWJ5QnMzbUw3eHFXWXY0ZHljQ0U0dXI4aFMwbTZSQXVCMkxxSHNm?oc=5
 - Matching terms: product
 - Summary: 11 Best Digital Products to Sell Online in 2026 Shopify
+
+### 57. Digital Dropshipping (2027): What It Is, Why It’s Appealing, Common Challenges, Popular Products, and How To Start - Shopify
+- Lane: Design and digital services
+- Published: 2026-12-01 (27 days old)
+- Source: https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zeVRIbl80NjZVbE4wYkplLWVFY0V1NFBPYmxiQ182WVg2dGpKUWYyYzJiR0J0ZlZnSUE1ZHFOcW0zQjJJM1RkSnVZZ2FIb3NaTUhYVDhEMVoxYU1HRkE?oc=5
+- Matching terms: product
+- Summary: Digital Dropshipping (2027): What It Is, Why It’s Appealing, Common Challenges, Popular Products, and How To Start Shopify
+
+### 58. How To Sell on Roblox: Virtual and Physical Products (2026) - Shopify
+- Lane: Design and digital services
+- Published: 2026-12-01 (27 days old)
+- Source: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaF9IUS1HQ2J3eWdCTTBERmpKRE56dWhab3dJWHFfaGd0STBuZVNnZ2tvVDZzc3lwZ1RyWUNrb0tpVi1rcGdYeEIwWG9DQnlWeUIyMEVlZm5obGFRbXJz?oc=5
+- Matching terms: product
+- Summary: How To Sell on Roblox: Virtual and Physical Products (2026) Shopify
+
+### 59. E-commerce Market Size, Share | Industry Report, 2035 - Market Research Future
+- Lane: Global products and ecommerce
+- Published: 2026-12-01 (27 days old)
+- Source: https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdUotSTltd1pRdjVnYVFpMEhZZGktNllRb0U1TDZhLVFZUlVnTmNKc21Uc0ZqVjNQSFVOU3FMbTgzbGdaLVVUREdoZERBdjM0NERlYTQxbnBaS2k0QU9oSmFUanZNX2w0YXBELVNFTExzNDJ4bENZ?oc=5
+- Matching terms: e-commerce
+- Summary: E-commerce Market Size, Share | Industry Report, 2035 Market Research Future
+
+### 60. Top 20 TikTok Trending Products to Sell in 2027 - Shopify
+- Lane: Global products and ecommerce
+- Published: 2026-12-01 (27 days old)
+- Source: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KOFFOSU43RzRKSmp6Y3JHWlZEZkxMSmNKMUZ6RUpDOEZKbmVwVXltaXhCd2RhcXlJNURtd3p1Y0RKdWxtbEIwb25SbDJCZkZINXVvRGQ2Z3ZGTUk?oc=5
+- Matching terms: product
+- Summary: Top 20 TikTok Trending Products to Sell in 2027 Shopify
 
 ## Decision checklist before spending time or money
 
